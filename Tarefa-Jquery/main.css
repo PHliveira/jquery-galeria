@@ -1,0 +1,21 @@
+section {
+    background-color: antiquewhite;
+    padding: 25px;
+    cursor: pointer;
+
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+    max-height: 960px;
+    height: 500px;
+    
+}
+
+
+.done {
+    text-decoration: line-through;
+    
+}
